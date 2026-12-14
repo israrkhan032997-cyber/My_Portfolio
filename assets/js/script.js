@@ -2,6 +2,35 @@
 
 
 
+// extra project cards (added before the filter code so filters include them)
+const extraProjects = [
+  {
+    title: "Parking Space Occupancy Detector",
+    category: "Computer Vision",
+    link: "https://github.com/israrkhan032997-cyber/Parking-Space-Occupancy-Detector",
+    image: "https://raw.githubusercontent.com/israrkhan032997-cyber/Parking-Space-Occupancy-Detector/HEAD/assets/app_annotated_output.png"
+  }
+];
+
+const projectList = document.querySelector(".project-list");
+
+extraProjects.forEach(function (p) {
+  const item = document.createElement("li");
+  item.className = "project-item  active";
+  item.setAttribute("data-filter-item", "");
+  item.dataset.category = p.category.toLowerCase();
+  item.innerHTML = '<a target="_blank" rel="noopener"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div><img loading="lazy"></figure><h3 class="project-title"></h3><p class="project-category"></p></a>';
+  item.querySelector("a").href = p.link;
+  const img = item.querySelector("img");
+  img.alt = p.title;
+  img.src = p.image;
+  item.querySelector(".project-title").textContent = p.title;
+  item.querySelector(".project-category").textContent = p.category;
+  projectList.appendChild(item);
+});
+
+
+
 // element toggle function
 const elementToggleFunc = function (elem) { elem.classList.toggle("active"); }
 
