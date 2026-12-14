@@ -36,9 +36,8 @@ section{padding-top:64px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .pad{padding:18px 20px}
 .card p,.row span{color:var(--mute)}
-a.card{text-decoration:none;color:var(--ink);transition:border-color .2s}
-a.card:hover,a.card:focus-visible{border-color:var(--teal)}
-a.card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.links{display:flex;gap:18px;margin-top:10px;font-weight:600}
 [hidden]{display:none!important}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px;margin-top:32px}
 .row{border-left:3px solid var(--teal);padding-left:16px;margin:18px 0}
@@ -105,8 +104,9 @@ const base = "https://github.com/israrkhan032997-cyber/";
 const week = base + "Mentorship-Program--Devsil/blob/main/Weekly%20Mini%20Projects/";
 const week2 = base + "1-Mentorship-Program--Devsil/blob/main/Weekly%20Mini%20Projects/";
 const img = "assets/images/thumbnail/";
+// title, category, code link, image, live demo link (optional)
 const projects = [
-  ["Parking Space Occupancy Detector", "Computer Vision", base + "Parking-Space-Occupancy-Detector", "https://raw.githubusercontent.com/israrkhan032997-cyber/Parking-Space-Occupancy-Detector/HEAD/assets/app_annotated_output.png"],
+  ["Parking Space Occupancy Detector", "Computer Vision", base + "Parking-Space-Occupancy-Detector", "https://raw.githubusercontent.com/israrkhan032997-cyber/Parking-Space-Occupancy-Detector/HEAD/assets/app_annotated_output.png", "https://parking-space-occupancy-detector-2wqxvj9p8dxhx3gentxk3p.streamlit.app/"],
   ["Weather Messy Data Cleaning", "Data Analytics", week + "Week%201/01_project_No_01.ipynb", img + "project1.png"],
   ["Iris Data Cleaning", "Data Analytics", week + "Week%202/02_project_No_2.ipynb", img + "project2.png"],
   ["Public Transport Data Analytics", "Data Analytics", week + "week%203/03_project_No_3.ipynb", img + "project31.png"],
@@ -124,7 +124,8 @@ const services = [
   ["MLOps and Consultancy", "Deploying models on AWS and advising on data problems."]
 ];
 const $ = id => document.getElementById(id);
-$("projects").innerHTML = projects.map(([t, c, u, i]) => `<a class="card" data-cat="${c}" href="${u}" target="_blank" rel="noopener"><img src="${i}" alt="${t}" loading="lazy"><div class="pad"><h3>${t}</h3><p>${c}</p></div></a>`).join("");
+const link = (url, text) => `<a href="${url}" target="_blank" rel="noopener">${text}</a>`;
+$("projects").innerHTML = projects.map(([t, c, u, i, demo]) => `<article class="card" data-cat="${c}">${link(demo || u, `<img src="${i}" alt="${t}" loading="lazy">`)}<div class="pad"><h3>${t}</h3><p>${c}</p><div class="links">${demo ? link(demo, "Live demo") : ""}${link(u, "Code")}</div></div></article>`).join("");
 $("serviceList").innerHTML = services.map(([t, d]) => `<div class="card pad"><h3>${t}</h3><p>${d}</p></div>`).join("");
 $("filters").innerHTML = ["All", ...new Set(projects.map(p => p[1]))].map((c, n) => `<li style="all:unset"><button aria-pressed="${n === 0}">${c}</button></li>`).join("");
 $("filters").addEventListener("click", e => {
