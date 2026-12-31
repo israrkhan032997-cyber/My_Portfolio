@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 540" width="960" height="540" font-family="Arial, Liberation Sans, sans-serif" font-weight="bold">
+  <title>SlideForge — AI Presentation Designer</title>
+  <defs>
+    <linearGradient id="sky" x2=".95" y2="1">
+      <stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffdec0"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ff8041"/><stop offset="1" stop-color="#fa431c"/>
+    </linearGradient>
+    <g id="cover">
+      <rect width="674" height="379" fill="url(#sky)"/>
+      <circle cx="554" cy="165" r="83" fill="url(#sun)"/>
+      <path fill="#ffb17e" d="M0 283 Q90 231 197 275 T390 269 L521 213 L580 226 L674 167 V379 H0Z"/>
+      <path fill="#ee673c" d="M0 255 L95 278 L199 295 L328 274 L430 288 L583 219 L674 204 V379 H0Z"/>
+      <path fill="#a13526" d="M0 285 L145 320 L231 311 L367 327 L446 285 L565 263 L621 243 L674 262 V379 H0Z"/>
+      <path fill="#291e2b" d="M0 306 Q105 358 224 339 T407 331 L547 293 L617 282 L674 264 V379 H0Z"/>
+      <g fill="#221d2b" font-size="67" letter-spacing="-3">
+        <text x="40" y="94">AI</text>
+        <text x="40" y="162">Presentation</text>
+        <text x="40" y="230">Designer</text>
+      </g>
+      <path fill="#f45727" d="M129 40 Q132 61 153 64 Q132 67 129 88 Q126 67 105 64 Q126 61 129 40 M154 29 Q155 40 166 41 Q155 43 154 54 Q152 43 141 41 Q152 40 154 29"/>
+    </g>
+  </defs>
+  <rect width="960" height="540" fill="#222535"/>
+  <path fill="#151824" d="M0 0H960V88H0Z M0 88H214V540H0Z"/>
+  <g transform="translate(26 18) scale(1.3)">
+    <rect width="40" height="40" rx="12" fill="#fa5b35"/>
+    <path fill="white" d="M7 16 22 7h11L18 16zm0 8 15-9h11L18 24zm0 8 15-9h11L18 32z"/>
+  </g>
+  <g fill="white">
+    <text x="92" y="58" font-size="41" letter-spacing="-1.5">SlideForge</text>
+    <path d="M514 30L535 44L514 58Z"/>
+    <text x="549" y="55" font-size="30">Present</text>
+    <rect x="691" y="15" width="245" height="58" rx="15" fill="#eb4c20"/>
+    <text x="814" y="55" font-size="31" text-anchor="middle">Export PPTX</text>
+  </g>
+  <use xlink:href="#cover" x="250" y="124"/>
+  <rect x="34" y="133" width="164" height="99" rx="9" fill="none" stroke="#ff7040" stroke-width="5"/>
+  <use xlink:href="#cover" transform="translate(41 140) scale(.22255)"/>
+  <g font-size="22" fill="#e6e8ef" text-anchor="middle">
+    <text x="16" y="191" fill="#ff8056">1</text><text x="16" y="322">2</text><text x="16" y="453">3</text>
+  </g>
+  <g transform="translate(41 271)">
+    <rect width="150" height="85" fill="#fff5e8"/>
+    <path stroke="#322633" stroke-width="7" d="M13 17H80"/>
+    <path stroke="#ff7040" stroke-width="15" d="M21 73V56M48 73V45M75 73V51M102 73V33"/>
+    <path stroke="#a13526" stroke-width="15" d="M129 73V18"/>
+  </g>
+  <g transform="translate(41 402)">
+    <rect width="150" height="85" fill="#fff5e8"/>
+    <circle cx="43" cy="43" r="24" fill="none" stroke="#ff7040" stroke-width="14"/>
+    <path d="M43 19A24 24 0 0 1 67 43" fill="none" stroke="#322633" stroke-width="14"/>
+    <path stroke="#322633" stroke-width="7" d="M84 28H137"/>
+    <path stroke="#da936f" stroke-width="5" d="M84 44H131 M84 56H119"/>
+  </g>
+</svg>
